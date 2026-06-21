@@ -106,7 +106,7 @@ export default function Hero() {
               <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-surface-card to-transparent" />
             </div>
             <div className="absolute -bottom-4 -right-4 rounded-xl border border-accent/20 bg-surface-elevated px-5 py-3 shadow-xl">
-              <p className="text-2xl font-bold text-accent">5+</p>
+              <p className="text-2xl font-bold text-accent">3+</p>
               <p className="text-xs text-zinc-500">Years Experience</p>
             </div>
           </div>
