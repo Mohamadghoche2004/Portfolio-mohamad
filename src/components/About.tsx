@@ -53,9 +53,12 @@ export default function About() {
               </div>
               <ul className="space-y-3">
                 {languages.map((lang) => (
-                  <li key={lang.name} className="flex items-center justify-between text-sm">
+                  <li
+                    key={lang.name}
+                    className="flex items-center justify-between gap-4 text-sm max-[374px]:flex-col max-[374px]:items-start max-[374px]:gap-1"
+                  >
                     <span className="font-medium text-zinc-300">{lang.name}</span>
-                    <span className="text-zinc-500">{lang.level}</span>
+                    <span className="text-zinc-500 min-[375px]:text-right">{lang.level}</span>
                   </li>
                 ))}
               </ul>
